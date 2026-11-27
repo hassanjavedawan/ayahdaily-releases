@@ -4,6 +4,16 @@ Prayer times, Quran, hadith, duas, Qibla and daily trackers, in English and Urdu
 
 **[Download the latest version](https://github.com/hassanjavedawan/ayahdaily-releases/releases/latest)**
 
+## Screenshots
+
+<p>
+  <img src="screenshots/home.png" width="240" alt="Home: next prayer and countdown">
+  <img src="screenshots/mushaf.png" width="240" alt="Mushaf page view">
+  <img src="screenshots/quran.png" width="240" alt="Quran surah list">
+  <img src="screenshots/urdu.png" width="240" alt="Home in Urdu, right to left">
+  <img src="screenshots/worship.png" width="240" alt="Worship tools">
+</p>
+
 ## Install
 
 1. On your Android phone, open the link above and download the `.apk` file.
