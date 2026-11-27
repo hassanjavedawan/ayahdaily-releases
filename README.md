@@ -25,6 +25,20 @@ Prayer times, Quran, hadith, duas, Qibla and daily trackers, in English and Urdu
   <img src="screenshots/worship.png" width="240" alt="Worship, dark theme">
 </p>
 
+**[Download the latest version](https://github.com/hassanjavedawan/ayahdaily-releases/releases/latest)**
+
+## Install
+
+1. On your Android phone, open the link above and download the `.apk` file.
+2. Open it. If Android asks, allow your browser to install apps.
+3. Press **Install**.
+
+To update later, download the new version and install it over the old one. Your data stays.
+
+## اردو
+
+اوپر دیے گئے لنک سے `.apk` فائل ڈاؤن لوڈ کریں، اسے کھولیں اور **Install** دبائیں۔ اگر Android پوچھے تو براؤزر کو انسٹال کی اجازت دیں۔ نیا ورژن آئے تو اسے ڈاؤن لوڈ کر کے پرانی ایپ کے اوپر انسٹال کریں، آپ کا ڈیٹا محفوظ رہے گا۔
+
 ---
 
 A product of [Up24 Solutions](https://up24solutions.com) and [Techrax Solutions](https://techraxsolutions.com).
