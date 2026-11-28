@@ -25,6 +25,8 @@ Prayer times, Quran, hadith, duas, Qibla and daily trackers, in English and Urdu
   <img src="screenshots/worship.png" width="240" alt="Worship, dark theme">
 </p>
 
+**Website:** https://ayahdaily.up24solutions.com · **[Privacy policy](https://ayahdaily.up24solutions.com/privacy)**
+
 **[Download the latest version](https://github.com/hassanjavedawan/ayahdaily-releases/releases/latest)**
 
 ## Install
